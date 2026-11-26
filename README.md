@@ -1,5 +1,7 @@
 # IFB220 Assignment 2: Topic-Constrained Chatbot with Layered AI Guardrails
 
+*This project was created for IFB220 Assignment 2 at Uni*
+
 **Name:** Kendric Tristan  
 **Unit:** IFB220 Introduction to AI for IT Professionals  
 
