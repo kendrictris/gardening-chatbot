@@ -1,0 +1,4 @@
+# IFB220 Assignment 2 — Python dependencies
+# Install with:  pip install -r requirements.txt
+requests>=2.31.0      # HTTP calls to the IFB220 APIM portal
+python-dotenv>=1.0.0  # Loads IFB220_API_KEY from .env file
